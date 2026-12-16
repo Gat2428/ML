@@ -73,4 +73,3 @@ probability = model.predict_proba(patient).max()
 print("\nNew Patient Diagnosis:")
 print("Condition:", "Benign" if prediction == 1 else "Malignant")
 print("Prediction Probability:", round(probability, 2))
-```
