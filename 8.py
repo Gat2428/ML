@@ -20,9 +20,7 @@ def lwr(x, tau=0.3):
     w = np.exp(                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        -np.sum((X - x)**2, axis=1) / (2 * tau**2))
     A = np.c_[np.ones(len(X)), X]
     b = np.r_[1, x]
-    theta = np.linalg.pinv(
-        A.T @ (w[:, None] * A)
-    ) @ (A.T @ (w * y))
+    theta = np.linalg.pinv(A.T @ (w[:, None] * A)) @ (A.T @ (w * y))
     return b @ theta
 
 
