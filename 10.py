@@ -14,7 +14,6 @@ print(data.groupby("Segment").mean(numeric_only=True).round(2))
 data["Membership_Probability"] = prob.max(axis=1).round(2)
 print("\nSample Customer Assignments:")
 print(data.head(10)) 
-
 print("\nSegment Interpretation:")
 for s, row in data.groupby("Segment").mean(numeric_only=True).iterrows():
  print(f"\nSegment {s}:")
